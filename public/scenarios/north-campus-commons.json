@@ -4,7 +4,7 @@
   "version": "1.1.0",
   "name": "North Campus Commons",
   "fictional": true,
-  "disclaimer": "Fictional demonstration site. It is not a real UBC or other campus location and contains no measured site data. All geometry and climate presets are invented for comparative illustration.",
+  "disclaimer": "Fictional demonstration site. It is not a real campus location and contains no measured site data. All geometry and climate presets are invented for comparative illustration.",
   "coordinateSystem": "Local plan metres. Origin at plaza centre, x grows east, z grows south, y is up. Generic latitude 49 degrees north for simplified sun angles.",
   "latitudeDeg": 49,
   "bounds": {

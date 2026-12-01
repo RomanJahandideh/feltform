@@ -14,16 +14,7 @@ pages, DOI) before reuse in any paper or proposal.
 | 4 | Lewis, J. R., Utesch, B. S., & Maher, D. E. (2013). UMUX-LITE. CHI 2013. | Usability placeholder | to verify (and obtain exact item wording) |
 | 5 | Cooper, P. I. (1969). The absorption of radiation in solar stills. *Solar Energy*, 12. (declination approximation) | `sun.ts` comment | to verify |
 
-## Context links provided by the author (not affiliation)
-
-| Link | Purpose | Status |
-|---|---|---|
-| https://sala.ubc.ca/people/xun-liu/ | High-level research context | to verify the page still exists and its wording before quoting |
-| https://genenv.ai/ | High-level research context | to verify |
-| https://genenv.ai/openings | Context only | to verify |
-| https://sala.ubc.ca/program/ph-d-in-design-technology-and-society/ | Programme context | to verify |
-
-No text, logo or visual identity from these sites is used in FeltForm.
+No text, logo or visual identity from any institution's website is used in FeltForm.
 
 ## Author's own work referred to
 

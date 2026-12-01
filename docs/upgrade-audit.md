@@ -1,4 +1,4 @@
-# Upgrade audit: HCI and GenEnv upgrade
+# Upgrade audit: HCI research upgrade
 
 Date of audit: 2026-11-30. Audited state: the in-progress MVP (no release yet, nothing deployed).
 

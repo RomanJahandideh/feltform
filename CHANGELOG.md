@@ -2,7 +2,7 @@
 
 All entries describe software changes. None reports study findings; no study has been run.
 
-## 0.2.0 (2026-12-01): HCI and GenEnv upgrade
+## 0.2.0 (2026-12-01): HCI research upgrade
 
 Gap report: [docs/upgrade-audit.md](docs/upgrade-audit.md).
 

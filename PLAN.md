@@ -61,7 +61,7 @@ and human approval, decision trail, study conditions, counterbalancing, local lo
 - [x] Phase 7 Study mode
 - [x] Phase 8 documentation, tests, e2e, polish
 
-## 4b. Upgrade milestones (HCI and GenEnv upgrade, see docs/upgrade-audit.md)
+## 4b. Upgrade milestones (HCI research upgrade, see docs/upgrade-audit.md)
 
 - [x] U1 Gap report
 - [x] U2 Four-condition study architecture (A-D)

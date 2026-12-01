@@ -55,10 +55,8 @@ optional physiology extension is documented as future work only.
 ## 6. Context, without affiliation
 
 The project was shaped with awareness of research on human-AI co-design, performance-informed design, design computation
-and agentic AI for the built environment, including the public descriptions of the Generative Environments Lab and the PhD
-in Design, Technology and Society at UBC SALA (links in [source-verification.md](source-verification.md), to be verified).
-**FeltForm was not requested, reviewed, approved, funded or validated by UBC, SALA, the Generative Environments Lab, or
-Professor Xun Liu.** It is an independent prototype offered as a basis for discussion.
+and agentic AI for the built environment. **FeltForm is an independent prototype. It was not requested, reviewed,
+approved, funded or validated by any university, lab or researcher.** It is offered as a basis for discussion.
 
 ## 7. What would count as evidence
 
