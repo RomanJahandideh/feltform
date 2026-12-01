@@ -1,0 +1,236 @@
+{
+  "format": "feltform-exchange",
+  "formatVersion": 1,
+  "scenarioId": "north-campus-commons",
+  "scenarioVersion": "1.1.0",
+  "crsLabel": "Local plan metres. Origin at plaza centre, x grows east, z grows south, y is up. Generic latitude 49 degrees north for simplified sun angles.",
+  "units": "m",
+  "axes": "x east, z south, y up (plan origin at plaza centre)",
+  "objects": {
+    "buildings": [
+      {
+        "id": "library-block",
+        "label": "Library Block (fixed)",
+        "footprint": {
+          "minX": -40,
+          "minZ": -40,
+          "maxX": -22,
+          "maxZ": 6
+        },
+        "height": 18,
+        "setback": 0,
+        "editable": false,
+        "aiEditable": true
+      },
+      {
+        "id": "studio-block",
+        "label": "Studio Block (editable massing)",
+        "footprint": {
+          "minX": 22,
+          "minZ": -12,
+          "maxX": 40,
+          "maxZ": 40
+        },
+        "height": 15,
+        "setback": 0,
+        "editable": true,
+        "aiEditable": true
+      }
+    ],
+    "trees": [
+      {
+        "id": "tree-west-1",
+        "label": "West-edge tree A",
+        "x": -15,
+        "z": 24,
+        "canopyDiameter": 3.5,
+        "density": 0.55,
+        "existing": true,
+        "aiEditable": false
+      },
+      {
+        "id": "tree-west-2",
+        "label": "West-edge tree B",
+        "x": -12,
+        "z": 33,
+        "canopyDiameter": 3,
+        "density": 0.5,
+        "existing": true,
+        "aiEditable": true
+      },
+      {
+        "id": "tree-lawn-1",
+        "label": "Lawn tree A",
+        "x": 9,
+        "z": -22,
+        "canopyDiameter": 4,
+        "density": 0.6,
+        "existing": true,
+        "aiEditable": true
+      },
+      {
+        "id": "tree-lawn-2",
+        "label": "Lawn tree B",
+        "x": 16,
+        "z": -15,
+        "canopyDiameter": 3,
+        "density": 0.55,
+        "existing": true,
+        "aiEditable": true
+      },
+      {
+        "id": "tree-route-1",
+        "label": "Route tree",
+        "x": 3,
+        "z": -4,
+        "canopyDiameter": 3,
+        "density": 0.5,
+        "existing": true,
+        "aiEditable": true
+      },
+      {
+        "id": "tree-1",
+        "label": "Example new tree",
+        "x": 2,
+        "z": 18,
+        "canopyDiameter": 7,
+        "density": 0.7,
+        "existing": false,
+        "aiEditable": true
+      }
+    ],
+    "canopies": [
+      {
+        "id": "canopy-1",
+        "label": "Example seating canopy",
+        "x": 7.8,
+        "z": 11.2,
+        "width": 8,
+        "depth": 6,
+        "rotationDeg": 0,
+        "height": 3.5,
+        "transmittance": 0.15,
+        "aiEditable": true
+      }
+    ],
+    "surfaces": [
+      {
+        "id": "west-strip",
+        "label": "West strip paving",
+        "rect": {
+          "minX": -22,
+          "minZ": -30,
+          "maxX": -6,
+          "maxZ": 20
+        },
+        "material": "standard_concrete",
+        "aiEditable": true
+      },
+      {
+        "id": "south-forecourt",
+        "label": "South forecourt paving",
+        "rect": {
+          "minX": -20,
+          "minZ": 20,
+          "maxX": 20,
+          "maxZ": 40
+        },
+        "material": "dark_paving",
+        "aiEditable": true
+      },
+      {
+        "id": "lawn",
+        "label": "North-east lawn",
+        "rect": {
+          "minX": 2,
+          "minZ": -28,
+          "maxX": 20,
+          "maxZ": -6
+        },
+        "material": "planted_ground",
+        "aiEditable": true
+      },
+      {
+        "id": "seating-terrace",
+        "label": "Seating terrace paving",
+        "rect": {
+          "minX": 4,
+          "minZ": 4,
+          "maxX": 18,
+          "maxZ": 16
+        },
+        "material": "light_permeable",
+        "aiEditable": true
+      },
+      {
+        "id": "route",
+        "label": "Pedestrian route paving",
+        "rect": {
+          "minX": -6,
+          "minZ": -40,
+          "maxX": 0,
+          "maxZ": 40
+        },
+        "material": "light_permeable",
+        "aiEditable": true
+      }
+    ],
+    "zones": [
+      {
+        "id": "site",
+        "label": "Whole open site",
+        "kind": "plaza",
+        "rect": {
+          "minX": -40,
+          "minZ": -40,
+          "maxX": 40,
+          "maxZ": 40
+        }
+      },
+      {
+        "id": "seating",
+        "label": "Seating zone",
+        "kind": "seating",
+        "rect": {
+          "minX": 4,
+          "minZ": 4,
+          "maxX": 18,
+          "maxZ": 16
+        }
+      },
+      {
+        "id": "route",
+        "label": "Pedestrian route",
+        "kind": "path",
+        "rect": {
+          "minX": -6,
+          "minZ": -40,
+          "maxX": 0,
+          "maxZ": 40
+        }
+      },
+      {
+        "id": "south-forecourt",
+        "label": "Sunny south forecourt",
+        "kind": "exposed",
+        "rect": {
+          "minX": -20,
+          "minZ": 20,
+          "maxX": 20,
+          "maxZ": 40
+        }
+      },
+      {
+        "id": "north-edge",
+        "label": "North wind edge",
+        "kind": "wind_edge",
+        "rect": {
+          "minX": -20,
+          "minZ": -40,
+          "maxX": 20,
+          "maxZ": -30
+        }
+      }
+    ]
+  }
+}

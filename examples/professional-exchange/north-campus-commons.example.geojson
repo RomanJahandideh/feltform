@@ -1,0 +1,614 @@
+{
+  "type": "FeatureCollection",
+  "feltform": {
+    "format": "feltform-geojson",
+    "formatVersion": 1,
+    "scenarioId": "north-campus-commons",
+    "scenarioVersion": "1.1.0",
+    "crsLabel": "Local plan metres. Origin at plaza centre, x grows east, z grows south, y is up. Generic latitude 49 degrees north for simplified sun angles.",
+    "units": "m",
+    "axisNote": "Coordinates are [x east, y north] in local plan metres; FeltForm z (south) = -y. Not WGS84."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -40,
+              -6
+            ],
+            [
+              -22,
+              -6
+            ],
+            [
+              -22,
+              40
+            ],
+            [
+              -40,
+              40
+            ],
+            [
+              -40,
+              -6
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feltformId": "library-block",
+        "kind": "building",
+        "label": "Library Block (fixed)",
+        "height": 18,
+        "setback": 0,
+        "setbackEdge": "east",
+        "aiEditable": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              22,
+              -40
+            ],
+            [
+              40,
+              -40
+            ],
+            [
+              40,
+              12
+            ],
+            [
+              22,
+              12
+            ],
+            [
+              22,
+              -40
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feltformId": "studio-block",
+        "kind": "building",
+        "label": "Studio Block (editable massing)",
+        "height": 15,
+        "setback": 0,
+        "setbackEdge": "west",
+        "aiEditable": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -40,
+              -40
+            ],
+            [
+              40,
+              -40
+            ],
+            [
+              40,
+              40
+            ],
+            [
+              -40,
+              40
+            ],
+            [
+              -40,
+              -40
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feltformId": "site",
+        "kind": "zone",
+        "zoneKind": "plaza",
+        "label": "Whole open site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4,
+              -16
+            ],
+            [
+              18,
+              -16
+            ],
+            [
+              18,
+              -4
+            ],
+            [
+              4,
+              -4
+            ],
+            [
+              4,
+              -16
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feltformId": "seating",
+        "kind": "zone",
+        "zoneKind": "seating",
+        "label": "Seating zone"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6,
+              -40
+            ],
+            [
+              0,
+              -40
+            ],
+            [
+              0,
+              40
+            ],
+            [
+              -6,
+              40
+            ],
+            [
+              -6,
+              -40
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feltformId": "route",
+        "kind": "zone",
+        "zoneKind": "path",
+        "label": "Pedestrian route"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -20,
+              -40
+            ],
+            [
+              20,
+              -40
+            ],
+            [
+              20,
+              -20
+            ],
+            [
+              -20,
+              -20
+            ],
+            [
+              -20,
+              -40
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feltformId": "south-forecourt",
+        "kind": "zone",
+        "zoneKind": "exposed",
+        "label": "Sunny south forecourt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -20,
+              30
+            ],
+            [
+              20,
+              30
+            ],
+            [
+              20,
+              40
+            ],
+            [
+              -20,
+              40
+            ],
+            [
+              -20,
+              30
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feltformId": "north-edge",
+        "kind": "zone",
+        "zoneKind": "wind_edge",
+        "label": "North wind edge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -22,
+              -20
+            ],
+            [
+              -6,
+              -20
+            ],
+            [
+              -6,
+              30
+            ],
+            [
+              -22,
+              30
+            ],
+            [
+              -22,
+              -20
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feltformId": "west-strip",
+        "kind": "surface",
+        "label": "West strip paving",
+        "material": "standard_concrete",
+        "aiEditable": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -20,
+              -40
+            ],
+            [
+              20,
+              -40
+            ],
+            [
+              20,
+              -20
+            ],
+            [
+              -20,
+              -20
+            ],
+            [
+              -20,
+              -40
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feltformId": "south-forecourt",
+        "kind": "surface",
+        "label": "South forecourt paving",
+        "material": "dark_paving",
+        "aiEditable": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2,
+              6
+            ],
+            [
+              20,
+              6
+            ],
+            [
+              20,
+              28
+            ],
+            [
+              2,
+              28
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feltformId": "lawn",
+        "kind": "surface",
+        "label": "North-east lawn",
+        "material": "planted_ground",
+        "aiEditable": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4,
+              -16
+            ],
+            [
+              18,
+              -16
+            ],
+            [
+              18,
+              -4
+            ],
+            [
+              4,
+              -4
+            ],
+            [
+              4,
+              -16
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feltformId": "seating-terrace",
+        "kind": "surface",
+        "label": "Seating terrace paving",
+        "material": "light_permeable",
+        "aiEditable": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6,
+              -40
+            ],
+            [
+              0,
+              -40
+            ],
+            [
+              0,
+              40
+            ],
+            [
+              -6,
+              40
+            ],
+            [
+              -6,
+              -40
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feltformId": "route",
+        "kind": "surface",
+        "label": "Pedestrian route paving",
+        "material": "light_permeable",
+        "aiEditable": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15,
+          -24
+        ]
+      },
+      "properties": {
+        "feltformId": "tree-west-1",
+        "kind": "tree",
+        "label": "West-edge tree A",
+        "canopyDiameter": 3.5,
+        "density": 0.55,
+        "existing": true,
+        "aiEditable": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12,
+          -33
+        ]
+      },
+      "properties": {
+        "feltformId": "tree-west-2",
+        "kind": "tree",
+        "label": "West-edge tree B",
+        "canopyDiameter": 3,
+        "density": 0.5,
+        "existing": true,
+        "aiEditable": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9,
+          22
+        ]
+      },
+      "properties": {
+        "feltformId": "tree-lawn-1",
+        "kind": "tree",
+        "label": "Lawn tree A",
+        "canopyDiameter": 4,
+        "density": 0.6,
+        "existing": true,
+        "aiEditable": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16,
+          15
+        ]
+      },
+      "properties": {
+        "feltformId": "tree-lawn-2",
+        "kind": "tree",
+        "label": "Lawn tree B",
+        "canopyDiameter": 3,
+        "density": 0.55,
+        "existing": true,
+        "aiEditable": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3,
+          4
+        ]
+      },
+      "properties": {
+        "feltformId": "tree-route-1",
+        "kind": "tree",
+        "label": "Route tree",
+        "canopyDiameter": 3,
+        "density": 0.5,
+        "existing": true,
+        "aiEditable": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2,
+          -18
+        ]
+      },
+      "properties": {
+        "feltformId": "tree-1",
+        "kind": "tree",
+        "label": "Example new tree",
+        "canopyDiameter": 7,
+        "density": 0.7,
+        "existing": false,
+        "aiEditable": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.8,
+              -14.2
+            ],
+            [
+              11.8,
+              -14.2
+            ],
+            [
+              11.8,
+              -8.2
+            ],
+            [
+              3.8,
+              -8.2
+            ],
+            [
+              3.8,
+              -14.2
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feltformId": "canopy-1",
+        "kind": "canopy",
+        "label": "Example seating canopy",
+        "centerX": 7.8,
+        "centerZ": 11.2,
+        "width": 8,
+        "depth": 6,
+        "rotationDeg": 0,
+        "height": 3.5,
+        "transmittance": 0.15,
+        "aiEditable": true
+      }
+    }
+  ]
+}

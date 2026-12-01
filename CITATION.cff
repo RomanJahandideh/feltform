@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you refer to this research prototype, please cite it as below. It is software, not a peer-reviewed publication."
+type: software
+title: "FeltForm: An Embodied Human-AI Microclimate Co-Designer for Early-Stage Landscape and Massing Design"
+abstract: >-
+  Research prototype. Deterministic, illustrative environmental proxies (not engineering predictions) on a fictional
+  site, an embodied walkthrough, a reflective AI partner with adjustable initiative and evidence-ID grounding, decision
+  provenance, stakeholder trade-off views, session replay and draft study instruments. No study results.
+authors:
+  - family-names: Jahandideh
+    given-names: Roman
+version: 0.2.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/RomanJahandideh/feltform"
+url: "https://romanjahandideh.github.io/feltform/"
+keywords:
+  - human-computer interaction
+  - human-AI co-design
+  - landscape architecture
+  - microclimate
+  - embodied interaction
+  - research prototype

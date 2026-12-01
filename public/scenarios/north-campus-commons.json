@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "id": "north-campus-commons",
+  "version": "1.1.0",
+  "name": "North Campus Commons",
+  "fictional": true,
+  "disclaimer": "Fictional demonstration site. It is not a real UBC or other campus location and contains no measured site data. All geometry and climate presets are invented for comparative illustration.",
+  "coordinateSystem": "Local plan metres. Origin at plaza centre, x grows east, z grows south, y is up. Generic latitude 49 degrees north for simplified sun angles.",
+  "latitudeDeg": 49,
+  "bounds": {
+    "minX": -40,
+    "minZ": -40,
+    "maxX": 40,
+    "maxZ": 40
+  },
+  "gridResolution": 64,
+  "defaultPresetId": "summer-afternoon",
+  "defaultMaterial": "standard_concrete",
+  "presets": [
+    {
+      "id": "summer-morning",
+      "label": "Summer Morning",
+      "description": "Low eastern sun, moderate heat loading, light wind from the north-north-west.",
+      "dayOfYear": 196,
+      "hour": 9,
+      "hourRange": [
+        7,
+        11
+      ],
+      "baseHeat": 0.45,
+      "heatLoad": 0.5,
+      "windFromDeg": 340,
+      "windStrength": 0.35,
+      "focusZoneIds": [
+        "route",
+        "seating"
+      ]
+    },
+    {
+      "id": "summer-afternoon",
+      "label": "Summer Afternoon",
+      "description": "High sun from the south-west, high heat-loading coefficients, wind from the north-north-west.",
+      "dayOfYear": 196,
+      "hour": 15,
+      "hourRange": [
+        10,
+        18
+      ],
+      "baseHeat": 0.75,
+      "heatLoad": 0.9,
+      "windFromDeg": 340,
+      "windStrength": 0.5,
+      "focusZoneIds": [
+        "seating",
+        "south-forecourt"
+      ]
+    },
+    {
+      "id": "warm-evening",
+      "label": "Warm Evening Event",
+      "description": "Low western sun, occupied seating, stored surface heat emphasised, wind from the west-south-west.",
+      "dayOfYear": 220,
+      "hour": 18,
+      "hourRange": [
+        16,
+        19
+      ],
+      "baseHeat": 0.55,
+      "heatLoad": 0.85,
+      "windFromDeg": 250,
+      "windStrength": 0.4,
+      "focusZoneIds": [
+        "seating"
+      ]
+    }
+  ],
+  "buildings": [
+    {
+      "id": "library-block",
+      "label": "Library Block (fixed)",
+      "footprint": {
+        "minX": -40,
+        "minZ": -40,
+        "maxX": -22,
+        "maxZ": 6
+      },
+      "height": 18,
+      "setback": 0,
+      "setbackEdge": "east",
+      "editable": false
+    },
+    {
+      "id": "studio-block",
+      "label": "Studio Block (editable massing)",
+      "footprint": {
+        "minX": 22,
+        "minZ": -12,
+        "maxX": 40,
+        "maxZ": 40
+      },
+      "height": 15,
+      "setback": 0,
+      "setbackEdge": "west",
+      "editable": true
+    }
+  ],
+  "trees": [
+    {
+      "id": "tree-west-1",
+      "label": "West-edge tree A",
+      "x": -15,
+      "z": 24,
+      "canopyDiameter": 3.5,
+      "density": 0.55,
+      "existing": true
+    },
+    {
+      "id": "tree-west-2",
+      "label": "West-edge tree B",
+      "x": -12,
+      "z": 33,
+      "canopyDiameter": 3,
+      "density": 0.5,
+      "existing": true
+    },
+    {
+      "id": "tree-lawn-1",
+      "label": "Lawn tree A",
+      "x": 9,
+      "z": -22,
+      "canopyDiameter": 4,
+      "density": 0.6,
+      "existing": true
+    },
+    {
+      "id": "tree-lawn-2",
+      "label": "Lawn tree B",
+      "x": 16,
+      "z": -15,
+      "canopyDiameter": 3,
+      "density": 0.55,
+      "existing": true
+    },
+    {
+      "id": "tree-route-1",
+      "label": "Route tree",
+      "x": 3,
+      "z": -4,
+      "canopyDiameter": 3,
+      "density": 0.5,
+      "existing": true
+    }
+  ],
+  "canopies": [],
+  "surfaces": [
+    {
+      "id": "west-strip",
+      "label": "West strip paving",
+      "rect": {
+        "minX": -22,
+        "minZ": -30,
+        "maxX": -6,
+        "maxZ": 20
+      },
+      "material": "standard_concrete"
+    },
+    {
+      "id": "south-forecourt",
+      "label": "South forecourt paving",
+      "rect": {
+        "minX": -20,
+        "minZ": 20,
+        "maxX": 20,
+        "maxZ": 40
+      },
+      "material": "dark_paving"
+    },
+    {
+      "id": "lawn",
+      "label": "North-east lawn",
+      "rect": {
+        "minX": 2,
+        "minZ": -28,
+        "maxX": 20,
+        "maxZ": -6
+      },
+      "material": "planted_ground"
+    },
+    {
+      "id": "seating-terrace",
+      "label": "Seating terrace paving",
+      "rect": {
+        "minX": 4,
+        "minZ": 4,
+        "maxX": 18,
+        "maxZ": 16
+      },
+      "material": "dark_paving"
+    },
+    {
+      "id": "route",
+      "label": "Pedestrian route paving",
+      "rect": {
+        "minX": -6,
+        "minZ": -40,
+        "maxX": 0,
+        "maxZ": 40
+      },
+      "material": "light_permeable"
+    }
+  ],
+  "zones": [
+    {
+      "id": "site",
+      "label": "Whole open site",
+      "kind": "plaza",
+      "rect": {
+        "minX": -40,
+        "minZ": -40,
+        "maxX": 40,
+        "maxZ": 40
+      }
+    },
+    {
+      "id": "seating",
+      "label": "Seating zone",
+      "kind": "seating",
+      "rect": {
+        "minX": 4,
+        "minZ": 4,
+        "maxX": 18,
+        "maxZ": 16
+      }
+    },
+    {
+      "id": "route",
+      "label": "Pedestrian route",
+      "kind": "path",
+      "rect": {
+        "minX": -6,
+        "minZ": -40,
+        "maxX": 0,
+        "maxZ": 40
+      }
+    },
+    {
+      "id": "south-forecourt",
+      "label": "Sunny south forecourt",
+      "kind": "exposed",
+      "rect": {
+        "minX": -20,
+        "minZ": 20,
+        "maxX": 20,
+        "maxZ": 40
+      }
+    },
+    {
+      "id": "north-edge",
+      "label": "North wind edge",
+      "kind": "wind_edge",
+      "rect": {
+        "minX": -20,
+        "minZ": -40,
+        "maxX": 20,
+        "maxZ": -30
+      }
+    }
+  ],
+  "constraints": {
+    "tree": {
+      "canopyDiameter": [
+        2,
+        12
+      ],
+      "density": [
+        0.2,
+        0.95
+      ],
+      "max": 20
+    },
+    "canopy": {
+      "width": [
+        2,
+        14
+      ],
+      "depth": [
+        2,
+        14
+      ],
+      "height": [
+        2.5,
+        6
+      ],
+      "transmittance": [
+        0.05,
+        0.6
+      ],
+      "max": 6
+    },
+    "building": {
+      "height": [
+        9,
+        30
+      ],
+      "setback": [
+        0,
+        8
+      ]
+    },
+    "calibrated": {
+      "buildingHeightMax": 24,
+      "sunElevationMin": 15
+    }
+  },
+  "baselineDesignId": "baseline"
+}
